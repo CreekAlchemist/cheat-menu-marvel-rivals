@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "CheatMenuMarvelRivals": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "rev": "tvmh-9772"
+}
