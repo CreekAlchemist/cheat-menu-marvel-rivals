@@ -1,0 +1,15 @@
+{
+  "build": "ab8m-86cfd3",
+  "stack": [
+    "go",
+    "php",
+    "javascript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 165,
+  "rev": "vvgq-68de"
+}
